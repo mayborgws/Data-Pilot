@@ -63,11 +63,11 @@ Confira algumas telas e funcionalidades do Data Pilot:
 
 ### 📈 Análise de vendas
 
-![Análise de vendas](images/analises_vendas.png)
+![Análise de vendas](images/analise_vendas.png)
 
 ### 📦 Análise de produtos
 
-![Análise de produtos](images/analises_produtos.png)
+![Análise de produtos](images/analises_produto.png)
 
 ### 🤖 Assistente inteligente
 
