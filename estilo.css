@@ -1,0 +1,440 @@
+/* ==========================================
+   DATA PILOT | IDENTIDADE VISUAL
+========================================== */
+
+:root {
+    --background: #100D10;
+    --sidebar: #1B1117;
+    --surface: #1D171C;
+    --surface-hover: #30202A;
+    --wine: #751B2B;
+    --wine-light: #8B294C;
+    --pink: #D83D70;
+    --pink-light: #EA8AAA;
+    --text: #F5F0F3;
+    --text-secondary: #B9AAB1;
+    --text-muted: #927F89;
+    --border: #38232D;
+}
+
+/* ==========================================
+   APLICAÇÃO E ESPAÇAMENTO
+========================================== */
+
+.stApp {
+    background-color: var(--background);
+    color: var(--text);
+}
+
+[data-testid="stMain"],
+[data-testid="stAppViewContainer"] {
+    background-color: var(--background);
+}
+
+[data-testid="stHeader"] {
+    background-color: transparent;
+}
+
+[data-testid="stMainBlockContainer"] {
+    padding-top: 1.15rem;
+    padding-bottom: 2rem;
+}
+
+h1, h2, h3, h4 {
+    color: var(--text);
+}
+
+p, label {
+    color: var(--text-secondary);
+}
+
+[data-testid="stMainBlockContainer"] h1,
+[data-testid="stMainBlockContainer"] h2,
+[data-testid="stMainBlockContainer"] h3 {
+    margin-top: 0.15rem;
+}
+
+[data-testid="stVerticalBlock"] {
+    gap: 0.75rem;
+}
+
+/* ==========================================
+   SIDEBAR
+========================================== */
+
+[data-testid="stSidebar"] {
+    background-color: var(--sidebar);
+    border-right: 1px solid var(--border);
+}
+
+[data-testid="stSidebar"] > div:first-child {
+    padding-top: 0.65rem;
+    padding-bottom: 0.8rem;
+}
+
+[data-testid="stSidebar"] [data-testid="stSidebarContent"] {
+    padding-top: 0.25rem;
+}
+
+[data-testid="stSidebar"] hr {
+    border-color: var(--border);
+    margin-top: 13px;
+    margin-bottom: 13px;
+}
+
+/* ==========================================
+   LOGOTIPO
+========================================== */
+
+.brand-block {
+    text-align: center;
+    padding: 5px 8px 18px;
+}
+
+.brand-symbol {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 58px;
+    height: 58px;
+    margin: 0 auto 11px;
+    border-radius: 16px;
+    background: linear-gradient(145deg, #8B294C, #D83D70);
+    color: #FFFFFF;
+    box-shadow: 0 8px 25px rgba(216, 61, 112, 0.18);
+}
+
+.brand-symbol svg {
+    width: 34px;
+    height: 34px;
+    display: block;
+}
+
+.brand-name {
+    color: var(--text);
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    line-height: 1.2;
+}
+
+.brand-name span {
+    color: var(--pink);
+}
+
+.brand-description {
+    color: var(--text-muted);
+    font-size: 9px;
+    letter-spacing: 1.8px;
+    margin-top: 5px;
+}
+
+/* ==========================================
+   TÍTULOS DA SIDEBAR
+========================================== */
+
+.sidebar-section-title {
+    color: var(--text-muted);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    padding: 2px 4px 8px;
+}
+
+/* ==========================================
+   NAVEGAÇÃO
+========================================== */
+
+[data-testid="stSidebar"] [data-testid="stButton"] button {
+    min-height: 43px;
+    justify-content: flex-start;
+    border-radius: 9px;
+    padding: 8px 12px;
+    font-size: 13px;
+    font-weight: 550;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+[data-testid="stSidebar"] [data-testid="stButton"] button[kind="secondary"] {
+    background: transparent;
+    color: var(--text-secondary);
+    border: 1px solid transparent;
+}
+
+[data-testid="stSidebar"] [data-testid="stButton"] button[kind="secondary"]:hover {
+    background: var(--surface-hover);
+    border-color: var(--border);
+    color: #FFFFFF;
+}
+
+[data-testid="stSidebar"] [data-testid="stButton"] button[kind="primary"] {
+    background: linear-gradient(100deg, rgba(117, 27, 43, 0.78), rgba(216, 61, 112, 0.18));
+    color: #FFFFFF;
+    border: 1px solid rgba(216, 61, 112, 0.48);
+    font-weight: 650;
+}
+
+[data-testid="stSidebar"] [data-testid="stButton"] button span[data-testid="stIconMaterial"] {
+    color: var(--pink-light);
+    font-size: 19px;
+}
+
+/* ==========================================
+   FILTROS
+========================================== */
+
+[data-testid="stSidebar"] [data-testid="stMultiSelect"] {
+    margin-bottom: 0.35rem;
+}
+
+[data-baseweb="select"] > div {
+    background-color: var(--surface);
+    border-color: var(--border);
+    border-radius: 8px;
+}
+
+[data-testid="stSidebar"] [data-testid="stMultiSelect"] label {
+    color: var(--text-secondary);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] p {
+    color: var(--text-muted);
+    font-size: 10px;
+    line-height: 1.45;
+}
+
+/* ==========================================
+   RODAPÉ
+========================================== */
+
+.sidebar-footer {
+    border-top: 1px solid var(--border);
+    padding: 15px 8px 8px;
+    margin-top: 12px;
+}
+
+.footer-symbol {
+    color: var(--pink);
+    font-size: 22px;
+    margin-bottom: 7px;
+}
+
+.footer-title {
+    color: var(--text);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.footer-description {
+    color: var(--text-muted);
+    font-size: 10px;
+    line-height: 1.5;
+    margin-top: 5px;
+}
+
+.footer-version {
+    color: var(--pink);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-top: 12px;
+}
+
+/* ==========================================
+   ASSINATURA DO DESENVOLVEDOR
+========================================== */
+
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"]:last-child p {
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    color: var(--pink-light) !important;
+    line-height: 1.5 !important;
+    text-align: flex-star !important;
+    letter-spacing: 0.1px;
+}
+
+/* ==========================================
+   INDICADORES
+========================================== */
+
+[data-testid="stMetric"] {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 15px;
+    min-width: 0;
+    overflow: hidden;
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--text-secondary);
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--text);
+    font-weight: 750;
+    font-size: clamp(1.15rem, 2vw, 1.8rem);
+    white-space: nowrap;
+    overflow: visible;
+    text-overflow: clip;
+}
+
+[data-testid="stMetricDelta"] {
+    font-size: 12px;
+}
+
+/* ==========================================
+   CONTAINERS E GRÁFICOS
+========================================== */
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    border-color: var(--border);
+    border-radius: 13px;
+}
+
+[data-testid="stPlotlyChart"] {
+    border-radius: 10px;
+}
+
+/* ==========================================
+   BOTÕES GERAIS
+========================================== */
+
+.stButton button {
+    border-radius: 9px;
+    transition: all 0.2s ease;
+}
+
+/* ==========================================
+   CHAT
+========================================== */
+
+[data-testid="stChatMessage"] {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+[data-testid="stChatInput"] {
+    border-color: var(--border);
+}
+
+/* ==========================================
+   TOP 5 PRODUTOS
+========================================== */
+
+.st-key-top-5-ranking {
+    min-height: 445px;
+}
+
+.st-key-top-5-ranking [data-testid="stVerticalBlock"] {
+    gap: 0.55rem;
+}
+
+.st-key-top-5-ranking [data-testid="stHorizontalBlock"] {
+    align-items: center;
+    min-height: 58px;
+    padding: 0.65rem 0.85rem;
+    margin-bottom: 0.15rem;
+    gap: 0.8rem;
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid rgba(255, 255, 255, 0.055);
+    border-radius: 10px;
+    transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.st-key-top-5-ranking [data-testid="stHorizontalBlock"]:hover {
+    background: rgba(216, 61, 112, 0.075);
+    border-color: rgba(234, 138, 170, 0.28);
+}
+
+.st-key-top-5-ranking [data-testid="stMarkdownContainer"] p {
+    margin: 0;
+    line-height: 1.35;
+}
+
+.st-key-top-5-ranking [data-testid="stHorizontalBlock"] p {
+    font-size: clamp(1.05rem, 1.5vw, 1.3rem);
+    letter-spacing: -0.02em;
+}
+
+.st-key-top-5-ranking [data-testid="stHorizontalBlock"] p strong {
+    font-weight: 650;
+}
+
+.st-key-top-5-ranking .ranking-position p {
+    color: var(--pink-light);
+    font-size: 1.35rem;
+    font-weight: 750;
+    text-align: center;
+}
+
+.st-key-top-5-ranking [data-testid="stHorizontalBlock"]:first-of-type {
+    background: rgba(216, 61, 112, 0.11);
+    border-color: rgba(216, 61, 112, 0.32);
+}
+
+.st-key-top-5-ranking [data-testid="stHorizontalBlock"]:first-of-type p {
+    color: #F5DCE5;
+}
+
+/* ==========================================
+   AJUSTES RESPONSIVOS
+========================================== */
+
+@media (max-width: 768px) {
+    [data-testid="stMainBlockContainer"] {
+        padding-top: 0.75rem;
+    }
+
+    .brand-block {
+        padding-top: 5px;
+    }
+
+    .brand-name {
+        font-size: 20px;
+    }
+
+    [data-testid="stMetric"] {
+        padding: 11px;
+    }
+
+    [data-testid="stMetricValue"] {
+        font-size: 1.15rem;
+    }
+
+    .st-key-top-5-ranking [data-testid="stHorizontalBlock"] {
+        padding: 0.55rem 0.65rem;
+    }
+
+    .st-key-top-5-ranking [data-testid="stHorizontalBlock"] p {
+        font-size: 1rem;
+    }
+
+    .footer-author {
+        font-size: 12px;
+    }
+}
+
+/* ==========================================
+   ALINHAMENTO DA NAVEGAÇÃO
+========================================== */
+
+[data-testid="stSidebar"] [data-testid="stButton"] button {
+    justify-content: flex-start !important;
+    text-align: left !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stButton"] button > div {
+    justify-content: flex-start !important;
+    width: 100%;
+}
+
+[data-testid="stSidebar"] [data-testid="stButton"] button p {
+    text-align: left !important;
+    width: 100%;
+    margin: 0;
+}
